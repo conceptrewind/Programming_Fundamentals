@@ -1,0 +1,19 @@
+
+
+{
+
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and Run GLUT Program",
+            "type": "shell",
+            "command": "g++ -IC:/msys64/mingw64/include -LC:/msys64/mingw64/lib lab1.cpp -lfreeglut -lopengl32 -o lab1.exe && ./lab1.exe",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "Compile lab1.cpp and run it in VS Code integrated terminal"
+        }
+    ]
+}
